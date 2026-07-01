@@ -1,0 +1,2667 @@
+canonical_identifier: bkk:krp/KR6n0122/v1
+canonical_location: https://kanripo.org/bkk/KR6n0122/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 大乘義章
+  identifiers:
+    alt_id:
+    - T44n1851
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T44/T44n1851.xml
+    old_id: T44n1851
+  edition:
+    short: bkk
+editions:
+- short: 原
+  label: 原
+  source_xml_id: wit1
+- short: 甲
+  label: 甲
+  source_xml_id: wit2
+- short: 大
+  label: 大
+  source_xml_id: wit.orig
+- short: 聖
+  label: 聖
+  source_xml_id: wit3
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6n0122_000.yaml, hash: 'sha256:abf835645397b0dd7ce6b7b7df058b6845e4927323f4a76e58f56c85ab7f2fa1'}
+  - {seq: 1, filename: KR6n0122_001.yaml, hash: 'sha256:6344e81248161ecd27f8fcb8c1b0d3974690b50d3112c6fb2bc4286096ff6306'}
+  - {seq: 2, filename: KR6n0122_002.yaml, hash: 'sha256:10b7cb15310d6a96bd5c76ca87ead936813328726b4b92e1081c50726a3b8bbe'}
+  - {seq: 4, filename: KR6n0122_004.yaml, hash: 'sha256:0a4e793a0c417b130b5a3c5489f408844d81314ea14f8f35508741479269455c'}
+  - {seq: 5, filename: KR6n0122_005.yaml, hash: 'sha256:0d1cf87088b49e7711379cfe63b899ab3cfb683415167dc3abb54b8193ae18c0'}
+  - {seq: 4, filename: KR6n0122_004.yaml, hash: 'sha256:0a4e793a0c417b130b5a3c5489f408844d81314ea14f8f35508741479269455c'}
+  - {seq: 7, filename: KR6n0122_007.yaml, hash: 'sha256:4cba01e9435c3cda747ad985de16c1e57cfb449c19ba8dc211bd57bc9fa61abc'}
+  - {seq: 8, filename: KR6n0122_008.yaml, hash: 'sha256:1a13a56ebabeee766972eeb2f6e4178422fc218d3b4726121741c64804a03c40'}
+  - {seq: 6, filename: KR6n0122_006.yaml, hash: 'sha256:90b3aa7f0cef56e52832ed54c4448a59ca3f3667e3e2e9cb11d2005d11388e3c'}
+  - {seq: 7, filename: KR6n0122_007.yaml, hash: 'sha256:4cba01e9435c3cda747ad985de16c1e57cfb449c19ba8dc211bd57bc9fa61abc'}
+  - {seq: 11, filename: KR6n0122_011.yaml, hash: 'sha256:8f0074ac6a69afde7b86a2a03337e20faa92f84f98f4a0d56c878b2baa07f4b5'}
+  - {seq: 12, filename: KR6n0122_012.yaml, hash: 'sha256:f2cdedf8bcd90a884603d14324b1772d8f25fac23ee54940e94279c43111426f'}
+  - {seq: 9, filename: KR6n0122_009.yaml, hash: 'sha256:b026be814b2060d4bcf807dae876e34ee47f24ef85bb0f63fb54f9610d359c3c'}
+  - {seq: 10, filename: KR6n0122_010.yaml, hash: 'sha256:f92fff016ef946322bf0b21d88cc7af928e222bff3aeeef15c98f4271416489d'}
+  - {seq: 11, filename: KR6n0122_011.yaml, hash: 'sha256:8f0074ac6a69afde7b86a2a03337e20faa92f84f98f4a0d56c878b2baa07f4b5'}
+  - {seq: 12, filename: KR6n0122_012.yaml, hash: 'sha256:f2cdedf8bcd90a884603d14324b1772d8f25fac23ee54940e94279c43111426f'}
+  - {seq: 13, filename: KR6n0122_013.yaml, hash: 'sha256:f1b75abef20099257b9d2e2a3c290556dd370b0f971da70d503267becdbbb524'}
+  - {seq: 14, filename: KR6n0122_014.yaml, hash: 'sha256:dc3d95492e6c61ac35e88eb30c3104ead9cfd957c6949ba54c7c546a1c1157f0'}
+  - {seq: 15, filename: KR6n0122_015.yaml, hash: 'sha256:bcbe82daf3acf273e0eff5c26cd43169290e3fcf973f20c47fe12a35412b5302'}
+  - {seq: 20, filename: KR6n0122_020.yaml, hash: 'sha256:00149deff46c03d9d6114145bb9c56dc9844e96210643a847a517d3856ede7d5'}
+  - {seq: 21, filename: KR6n0122_021.yaml, hash: 'sha256:68eef6ac7de7cad37e22fc14caefaed2864f930fd7a23fc2772c4112b36d70cd'}
+  - {seq: 22, filename: KR6n0122_022.yaml, hash: 'sha256:219223183f7921b9fff53970337515423f5ee351770ab8b04bbce08a8735cf2e'}
+  - {seq: 23, filename: KR6n0122_023.yaml, hash: 'sha256:35fc56223251e5ae6ceff5484d04ded71fe0e6bb2f39c353f35d0549888792dc'}
+  - {seq: 18, filename: KR6n0122_018.yaml, hash: 'sha256:d0ec54a08186a3c404af3f495941b39b9de702006e8195df9649d81ef063c4f9'}
+  - {seq: 19, filename: KR6n0122_019.yaml, hash: 'sha256:a8522ad7692d27f68962b634139abb9646620f013fb0019842dbe498f7272cb7'}
+  - {seq: 26, filename: KR6n0122_026.yaml, hash: 'sha256:bd1f3cf58d62f600eced12385b5fe8837a614949db15426ea97f0d8b5e1e45b4'}
+  - {seq: 27, filename: KR6n0122_027.yaml, hash: 'sha256:a6024cfa3f8afe8c5f5e1a0af57edd4cee3a68bbb65890f3374c02a561c2ff2e'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6n0122_001.markers.yaml, hash: 'sha256:a8eb23807c2ad28fcd000e8b99b1ca09d00276e5d5e4c84d1b7ace6d002b7aa9'}
+  - {seq: 2, role: markers, filename: assets/KR6n0122_002.markers.yaml, hash: 'sha256:2d05bfb3b9c6e5d96ad0d9f46322a057e70376bb9f93563fff713fcf874fb4ce'}
+  - {seq: 4, role: markers, filename: assets/KR6n0122_004.markers.yaml, hash: 'sha256:3673261bf7cf5e6f4b58a4b16ee17686f2d72aec81263e62223397f01c67e298'}
+  - {seq: 5, role: markers, filename: assets/KR6n0122_005.markers.yaml, hash: 'sha256:1fb77f9f9168367e6b9f36cce787abaed7b2fcb305b3887ea254cb0131a61709'}
+  - {seq: 7, role: markers, filename: assets/KR6n0122_007.markers.yaml, hash: 'sha256:7eabcc320d9ec0b2557a9cc53f8f625a23559616a758eca2f812ad69f7912e84'}
+  - {seq: 8, role: markers, filename: assets/KR6n0122_008.markers.yaml, hash: 'sha256:35a22e90ab0e326d88b442a34700151a9065b0ab4323414e4351e878d8e62d56'}
+  - {seq: 6, role: markers, filename: assets/KR6n0122_006.markers.yaml, hash: 'sha256:c9dd27fdae486fd573209b8fb1d055d81b4e3f2d034682e59d81b6e637157e3f'}
+  - {seq: 11, role: markers, filename: assets/KR6n0122_011.markers.yaml, hash: 'sha256:633b97967532880ba283c9db92ecdb4d54658c96a0a2ff74b0fc306f71a6aab9'}
+  - {seq: 12, role: markers, filename: assets/KR6n0122_012.markers.yaml, hash: 'sha256:a54b56fa76ae3af13cc0768c8336ce0bc87f5394fb30aaf7264bb7ba882bba11'}
+  - {seq: 9, role: markers, filename: assets/KR6n0122_009.markers.yaml, hash: 'sha256:596049f38868617187d610df38a4896432371223a5de2d67cf8ad165bb544054'}
+  - {seq: 10, role: markers, filename: assets/KR6n0122_010.markers.yaml, hash: 'sha256:261787f5d899ee2131f9dfbc00f08d8fdbbe7e703059cf6513da056bfcea4229'}
+  - {seq: 13, role: markers, filename: assets/KR6n0122_013.markers.yaml, hash: 'sha256:03784728db3be9cac56d9f2824c179b021f20060a5a3f555fba5b4d109e9f2c1'}
+  - {seq: 14, role: markers, filename: assets/KR6n0122_014.markers.yaml, hash: 'sha256:6f7cd2af65f61f1616020442727163a8efbed4bec9cc72bb9852fc0536c7326c'}
+  - {seq: 15, role: markers, filename: assets/KR6n0122_015.markers.yaml, hash: 'sha256:8d040f028c7012cbb5be6375a6069e905ed696427b9f4ca614ee60dafb507607'}
+  - {seq: 20, role: markers, filename: assets/KR6n0122_020.markers.yaml, hash: 'sha256:90edc6a2d6100e47b67e24ae04492edf7c92056eef0484363a8f29f3d902d112'}
+  - {seq: 21, role: markers, filename: assets/KR6n0122_021.markers.yaml, hash: 'sha256:77f01f5ea93aba82e2d87fec8e16df56736f5e18f77a1aa435fd63d7c990c01f'}
+  - {seq: 22, role: markers, filename: assets/KR6n0122_022.markers.yaml, hash: 'sha256:8c9fc6fda22b649dfca1550cb3e8f604b38be63c55e5aaffd96eb5a7dd97b12c'}
+  - {seq: 23, role: markers, filename: assets/KR6n0122_023.markers.yaml, hash: 'sha256:116fd0c038bb113d2c21925ea1603f4e5c0674feb09254aed26bfe342e05bf7e'}
+  - {seq: 18, role: markers, filename: assets/KR6n0122_018.markers.yaml, hash: 'sha256:af9b9cbdeba53a4680467c3be4045b0cf0da3f08042d142d9096eabfb722ede2'}
+  - {seq: 19, role: markers, filename: assets/KR6n0122_019.markers.yaml, hash: 'sha256:3ec6dda05fa2a2a66b8c10f6d9c8f31cd99cb16254c9c7a15fee1f7329957d9b'}
+  - {seq: 26, role: markers, filename: assets/KR6n0122_026.markers.yaml, hash: 'sha256:a744320c6b8e503d317b60a7fa8c1ca381d7ebecef695969e891f3bc5ec11536'}
+  - {seq: 27, role: markers, filename: assets/KR6n0122_027.markers.yaml, hash: 'sha256:42b0dd33a3e651cb19feb2b87d06bce1aff5a8b94f3b8d65ca78d714628efa0d'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6n0122_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 34489
+  label: 大乘義章卷第一草書惑人傷失之甚傳者必真慎勿草書
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6n0122_T_001-mulu-1
+    span:
+    - body
+    - 52
+    - 52
+  label: 一、教聚(三門)
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6n0122_T_001-mulu-2
+    span:
+    - body
+    - 52
+    - 52
+  label: 1 眾經教迹義(一)
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6n0122_T_001-mulu-3
+    span:
+    - body
+    - 2928
+    - 2928
+  label: 2 三藏義(一)
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6n0122_T_001-mulu-4
+    span:
+    - body
+    - 7375
+    - 7375
+  label: 3 十二部經義(一)
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6n0122_T_001-mulu-5
+    span:
+    - body
+    - 10107
+    - 10107
+  label: 二、義法聚(二十六門)
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6n0122_T_001-mulu-6
+    span:
+    - body
+    - 10140
+    - 10140
+  label: 4 佛性義(一)
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6n0122_T_001-mulu-7
+    span:
+    - body
+    - 18705
+    - 18705
+  label: 5 假名義(一)
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6n0122_T_001-mulu-8
+    span:
+    - body
+    - 24024
+    - 24024
+  label: 6 入不二門義(一)
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6n0122_T_001-mulu-9
+    span:
+    - body
+    - 25592
+    - 25592
+  label: 7 二諦義(一)
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6n0122_T_001-mulu-10
+    span:
+    - body
+    - 29607
+    - 29607
+  label: 8 二無我義(一)
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6n0122_T_001-mulu-11
+    span:
+    - body
+    - 32412
+    - 32412
+  label: 9 如法性實際義(一)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6n0122_T_002-juan-start
+    span:
+    - body
+    - 0
+    - 32378
+  label: 大乘義章卷第二
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6n0122_T_002-mulu-1
+    span:
+    - body
+    - 47
+    - 47
+  label: 10 三解脫門義(二)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6n0122_T_002-mulu-2
+    span:
+    - body
+    - 3704
+    - 3704
+  label: 11 三有為義(二)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6n0122_T_002-mulu-3
+    span:
+    - body
+    - 11730
+    - 11730
+  label: 12 三無為義(二)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6n0122_T_002-mulu-4
+    span:
+    - body
+    - 26031
+    - 26031
+  label: 13 四空義(二)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6n0122_T_002-mulu-5
+    span:
+    - body
+    - 27197
+    - 27197
+  label: 14 四優檀那義(二)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6n0122_T_002-mulu-6
+    span:
+    - body
+    - 30505
+    - 30505
+  label: 15 四悉檀義(二)
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6n0122_T_002-mulu-7
+    span:
+    - body
+    - 31744
+    - 31744
+  label: 16 四真實義(二)
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6n0122_T_003a-juan-start
+    span:
+    - body
+    - 0
+    - 19438
+  label: 大乘義章卷第三
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6n0122_T_003a-mulu-1
+    span:
+    - body
+    - 42
+    - 42
+  label: 17 四諦義(三本)
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6n0122_T_003a-mulu-2
+    span:
+    - body
+    - 7945
+    - 7945
+  label: 18 四緣義(三本)
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6n0122_T_003a-mulu-3
+    span:
+    - body
+    - 11948
+    - 11948
+  label: 19 五果義(三本)
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6n0122_T_003a-mulu-4
+    span:
+    - body
+    - 14862
+    - 14862
+  label: 20 六因義(三本)
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6n0122_T_003a-mulu-5
+    span:
+    - body
+    - 17256
+    - 17256
+  label: 21 四空義(三本)(此四空義與第二卷所出文全同故省略)
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6n0122_T_003a-mulu-6
+    span:
+    - body
+    - 17269
+    - 17269
+  label: 22 五法三自性義(三本)
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6n0122_T_003a-mulu-7
+    span:
+    - body
+    - 18703
+    - 18703
+  label: 23 六種相門義(三本)
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6n0122_T_003b-juan-start
+    span:
+    - body
+    - 0
+    - 23082
+  label: 大乘義章卷第三末
+  type: juan
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6n0122_T_003b-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 24 八識義(三末)
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6n0122_T_004-juan-start
+    span:
+    - body
+    - 0
+    - 30433
+  label: 大乘義章卷第四
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6n0122_T_004-mulu-1
+    span:
+    - body
+    - 34
+    - 34
+  label: 25 十因義(四)
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6n0122_T_004-mulu-2
+    span:
+    - body
+    - 7526
+    - 7526
+  label: 26 十一空義(四)
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6n0122_T_004-mulu-3
+    span:
+    - body
+    - 9564
+    - 9564
+  label: 27 十二因緣義(四)
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6n0122_T_004-mulu-4
+    span:
+    - body
+    - 18233
+    - 18233
+  label: 28 十八空義(四)
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6n0122_T_004-mulu-5
+    span:
+    - body
+    - 21618
+    - 21618
+  label: 29 二十二根義(四)
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6n0122_T_005a-juan-start
+    span:
+    - body
+    - 0
+    - 14908
+  label: 大乘義章卷第五本
+  type: juan
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6n0122_T_005a-mulu-1
+    span:
+    - body
+    - 4
+    - 4
+  label: 三、染法聚(六十門)
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6n0122_T_005a-mulu-2
+    span:
+    - body
+    - 123
+    - 123
+  label: 1 煩惱義(三十門)
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6n0122_T_005a-mulu-3
+    span:
+    - body
+    - 123
+    - 123
+  label: 30 二障義(五本)
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6n0122_T_005a-mulu-4
+    span:
+    - body
+    - 4595
+    - 4595
+  label: 31 三障義(五本)
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6n0122_T_005a-mulu-5
+    span:
+    - body
+    - 5126
+    - 5126
+  label: 32 三根三道三毒煩惱義(五本)
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6n0122_T_005a-mulu-6
+    span:
+    - body
+    - 6427
+    - 6427
+  label: 33 三使義(五本)
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6n0122_T_005a-mulu-7
+    span:
+    - body
+    - 6890
+    - 6890
+  label: 34 三漏義(五本)
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6n0122_T_005a-mulu-8
+    span:
+    - body
+    - 7126
+    - 7126
+  label: 35 四縛四流四枙義(五本)
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6n0122_T_005a-mulu-9
+    span:
+    - body
+    - 7500
+    - 7500
+  label: 36 四取義(五本)
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6n0122_T_005a-mulu-10
+    span:
+    - body
+    - 7919
+    - 7919
+  label: 37 四種身結義(五本)
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6n0122_T_005a-mulu-11
+    span:
+    - body
+    - 8135
+    - 8135
+  label: 38 五住地義(五本)
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6n0122_T_005a-mulu-12
+    span:
+    - body
+    - 12307
+    - 12307
+  label: 39 五蓋義(五本)
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6n0122_T_005b-juan-start
+    span:
+    - body
+    - 0
+    - 13804
+  label: 大乘義章卷第五末
+  type: juan
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6n0122_T_005b-mulu-1
+    span:
+    - body
+    - 4
+    - 4
+  label: 40 五下分結義(五末)
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6n0122_T_005b-mulu-2
+    span:
+    - body
+    - 720
+    - 720
+  label: 41 五上分結義(五末)
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6n0122_T_005b-mulu-3
+    span:
+    - body
+    - 1203
+    - 1203
+  label: 42 五慳義(五末)
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6n0122_T_005b-mulu-4
+    span:
+    - body
+    - 1753
+    - 1753
+  label: 43 五心𭢚義(五末)
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6n0122_T_005b-mulu-5
+    span:
+    - body
+    - 1993
+    - 1993
+  label: 44 五心縛義(五末)
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6n0122_T_005b-mulu-6
+    span:
+    - body
+    - 2063
+    - 2063
+  label: 45 六垢義(五末)
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6n0122_T_005b-mulu-7
+    span:
+    - body
+    - 2678
+    - 2678
+  label: 46 七漏義(五末)
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6n0122_T_005b-mulu-8
+    span:
+    - body
+    - 3130
+    - 3130
+  label: 47 七使義(五末)
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6n0122_T_005b-mulu-9
+    span:
+    - body
+    - 3488
+    - 3488
+  label: 48 八慢義(五末)
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6n0122_T_005b-mulu-10
+    span:
+    - body
+    - 3875
+    - 3875
+  label: 49 八種惡覺義(五末)
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6n0122_T_005b-mulu-11
+    span:
+    - body
+    - 4109
+    - 4109
+  label: 50 八妄想義(五末)
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6n0122_T_005b-mulu-12
+    span:
+    - body
+    - 5969
+    - 5969
+  label: 51 八倒義(五末)
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6n0122_T_005b-mulu-13
+    span:
+    - body
+    - 12050
+    - 12050
+  label: 52 九結義(五末)
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6n0122_T_006-juan-start
+    span:
+    - body
+    - 0
+    - 23201
+  label: 大乘義章卷第六
+  type: juan
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6n0122_T_006-mulu-1
+    span:
+    - body
+    - 46
+    - 46
+  label: 53 十使義(六)
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6n0122_T_006-mulu-2
+    span:
+    - body
+    - 10614
+    - 10614
+  label: 54 十纏義(六)
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6n0122_T_006-mulu-3
+    span:
+    - body
+    - 11701
+    - 11701
+  label: 55 十障義(六)
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6n0122_T_006-mulu-4
+    span:
+    - body
+    - 17540
+    - 17540
+  label: 56 十四難義(六)
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6n0122_T_006-mulu-5
+    span:
+    - body
+    - 19836
+    - 19836
+  label: 57 十六神我義(六)
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6n0122_T_006-mulu-6
+    span:
+    - body
+    - 20389
+    - 20389
+  label: 58 六十二見義(六)
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6n0122_T_006-mulu-7
+    span:
+    - body
+    - 23122
+    - 23122
+  label: 59 八萬四千煩惱義(六)
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6n0122_T_007-juan-start
+    span:
+    - body
+    - 0
+    - 25569
+  label: 大乘義章卷第七
+  type: juan
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6n0122_T_007-mulu-1
+    span:
+    - body
+    - 3
+    - 3
+  label: 2 諸業義(十六門)
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6n0122_T_007-mulu-2
+    span:
+    - body
+    - 77
+    - 77
+  label: 60 身等三業義(七)
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6n0122_T_007-mulu-3
+    span:
+    - body
+    - 2571
+    - 2571
+  label: 61 三性業義(七)
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6n0122_T_007-mulu-4
+    span:
+    - body
+    - 3345
+    - 3345
+  label: 62 三受報業義(七)
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6n0122_T_007-mulu-5
+    span:
+    - body
+    - 4833
+    - 4833
+  label: 63 三界繫業義(七)
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6n0122_T_007-mulu-6
+    span:
+    - body
+    - 8585
+    - 8585
+  label: 64 三時報業義(七)
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6n0122_T_007-mulu-7
+    span:
+    - body
+    - 12332
+    - 12332
+  label: 65 曲穢濁業義(七)
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6n0122_T_007-mulu-8
+    span:
+    - body
+    - 12505
+    - 12505
+  label: 66 黑白四業義(七)
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6n0122_T_007-mulu-9
+    span:
+    - body
+    - 14954
+    - 14954
+  label: 67 五逆義(七)
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6n0122_T_007-mulu-10
+    span:
+    - body
+    - 18484
+    - 18484
+  label: 68 六業義(七)
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6n0122_T_007-mulu-11
+    span:
+    - body
+    - 18702
+    - 18702
+  label: 69 七不善律儀義(七)
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6n0122_T_007-mulu-12
+    span:
+    - body
+    - 19954
+    - 19954
+  label: 70 八種語義(七)
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6n0122_T_007-mulu-13
+    span:
+    - body
+    - 21069
+    - 21069
+  label: 71 九業義(七)
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6n0122_T_007-mulu-14
+    span:
+    - body
+    - 21869
+    - 21869
+  label: 72 十不善業義(七)
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6n0122_T_007-mulu-15
+    span:
+    - body
+    - 24380
+    - 24380
+  label: 73 十四垢業義(七)
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6n0122_T_007-mulu-16
+    span:
+    - body
+    - 24787
+    - 24787
+  label: 74 十六惡律儀義(七)
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6n0122_T_007-mulu-17
+    span:
+    - body
+    - 25245
+    - 25245
+  label: 75 飲酒三十五失義(七)
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6n0122_T_008a-juan-start
+    span:
+    - body
+    - 0
+    - 13294
+  label: 大乘義章卷第八
+  type: juan
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6n0122_T_008a-mulu-1
+    span:
+    - body
+    - 4
+    - 4
+  label: 3 苦報義(十四門)
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6n0122_T_008a-mulu-2
+    span:
+    - body
+    - 86
+    - 86
+  label: 76 二種生死義(八本)
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6n0122_T_008a-mulu-3
+    span:
+    - body
+    - 4222
+    - 4222
+  label: 77 四生義(八本)
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6n0122_T_008a-mulu-4
+    span:
+    - body
+    - 4599
+    - 4599
+  label: 78 四有義(八本)
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6n0122_T_008a-mulu-5
+    span:
+    - body
+    - 6114
+    - 6114
+  label: 79 四識住義(八本)
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6n0122_T_008a-mulu-6
+    span:
+    - body
+    - 7251
+    - 7251
+  label: 80 四食義(八本)
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6n0122_T_008a-mulu-7
+    span:
+    - body
+    - 7827
+    - 7827
+  label: 81 五陰義(八本)
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6n0122_T_008b-juan-start
+    span:
+    - body
+    - 0
+    - 16200
+  label: 大乘義章卷第八末
+  type: juan
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6n0122_T_008b-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 82 六道義(八末)
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6n0122_T_008b-mulu-2
+    span:
+    - body
+    - 5611
+    - 5611
+  label: 83 七識住義(八末)
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6n0122_T_008b-mulu-3
+    span:
+    - body
+    - 5899
+    - 5899
+  label: 84 八難義(八末)
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6n0122_T_008b-mulu-4
+    span:
+    - body
+    - 7243
+    - 7243
+  label: 85 九眾生居義(八末)
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6n0122_T_008b-mulu-5
+    span:
+    - body
+    - 7540
+    - 7540
+  label: 86 十二入義(八末)
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6n0122_T_008b-mulu-6
+    span:
+    - body
+    - 11953
+    - 11953
+  label: 87 十八界義(八末)
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6n0122_T_008b-mulu-7
+    span:
+    - body
+    - 15774
+    - 15774
+  label: 88 二十五有義(八末)
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6n0122_T_008b-mulu-8
+    span:
+    - body
+    - 15959
+    - 15959
+  label: 89 四十居止義(八末)
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6n0122_T_009-juan-start
+    span:
+    - body
+    - 0
+    - 26194
+  label: 大乘義章卷第九
+  type: juan
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6n0122_T_009-mulu-1
+    span:
+    - body
+    - 4
+    - 4
+  label: 四、淨法聚(百三十三門)
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6n0122_T_009-mulu-2
+    span:
+    - body
+    - 80
+    - 80
+  label: 1 因法(百十五門)
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6n0122_T_009-mulu-3
+    span:
+    - body
+    - 80
+    - 80
+  label: 90 發菩提心義(九)
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6n0122_T_009-mulu-4
+    span:
+    - body
+    - 1230
+    - 1230
+  label: 91 迴向義(九)
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6n0122_T_009-mulu-5
+    span:
+    - body
+    - 2575
+    - 2575
+  label: 92 金剛三昧義(九)
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6n0122_T_009-mulu-6
+    span:
+    - body
+    - 7241
+    - 7241
+  label: 93 斷結義(九)
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6n0122_T_009-mulu-7
+    span:
+    - body
+    - 13354
+    - 13354
+  label: 94 滅盡定義(九)
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6n0122_T_009-mulu-8
+    span:
+    - body
+    - 18209
+    - 18209
+  label: 95 一乘義(九)
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6n0122_T_009-mulu-9
+    span:
+    - body
+    - 19985
+    - 19985
+  label: 96 二種莊嚴義(九)
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6n0122_T_009-mulu-10
+    span:
+    - body
+    - 21779
+    - 21779
+  label: 97 二種種性義(九)
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6n0122_T_009-mulu-11
+    span:
+    - body
+    - 24356
+    - 24356
+  label: 98 證教兩行義(九)
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6n0122_T_010-juan-start
+    span:
+    - body
+    - 0
+    - 29115
+  label: 大乘義章卷第十
+  type: juan
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6n0122_T_010-mulu-1
+    span:
+    - body
+    - 64
+    - 64
+  label: 99 三歸義(一〇)
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6n0122_T_010-mulu-2
+    span:
+    - body
+    - 5488
+    - 5488
+  label: 100 三學義(一〇)
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6n0122_T_010-mulu-3
+    span:
+    - body
+    - 7265
+    - 7265
+  label: 101 三聚戒義(一〇)
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6n0122_T_010-mulu-4
+    span:
+    - body
+    - 13527
+    - 13527
+  label: 102 三種律儀義(一〇)
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6n0122_T_010-mulu-5
+    span:
+    - body
+    - 16968
+    - 16968
+  label: 103 止觀捨義(一〇)
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6n0122_T_010-mulu-6
+    span:
+    - body
+    - 20643
+    - 20643
+  label: 104 三慧義(一〇)
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6n0122_T_010-mulu-7
+    span:
+    - body
+    - 22140
+    - 22140
+  label: 105 三種般若義(一〇)
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6n0122_T_010-mulu-8
+    span:
+    - body
+    - 23569
+    - 23569
+  label: 106 三智義(一〇)
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6n0122_T_010-mulu-9
+    span:
+    - body
+    - 24364
+    - 24364
+  label: 107 三量智義(一〇)
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6n0122_T_010-mulu-10
+    span:
+    - body
+    - 26217
+    - 26217
+  label: 108 同相三道義(一〇)
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6n0122_T_010-mulu-11
+    span:
+    - body
+    - 27463
+    - 27463
+  label: 109 別相三道義(一〇)
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6n0122_T_010-mulu-12
+    span:
+    - body
+    - 28413
+    - 28413
+  label: 110 三種住義(一〇)
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6n0122_T_011-juan-start
+    span:
+    - body
+    - 0
+    - 30248
+  label: 大乘義章卷第十一
+  type: juan
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6n0122_T_011-mulu-1
+    span:
+    - body
+    - 126
+    - 126
+  label: 111 煗等四心義(一一)
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6n0122_T_011-mulu-2
+    span:
+    - body
+    - 2803
+    - 2803
+  label: 112 人四依義(一一)
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6n0122_T_011-mulu-3
+    span:
+    - body
+    - 5768
+    - 5768
+  label: 113 法四依義(一一)
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6n0122_T_011-mulu-4
+    span:
+    - body
+    - 7858
+    - 7858
+  label: 114 四聖種義(一一)
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6n0122_T_011-mulu-5
+    span:
+    - body
+    - 9693
+    - 9693
+  label: 115 四親近行義(一一)
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6n0122_T_011-mulu-6
+    span:
+    - body
+    - 9974
+    - 9974
+  label: 116 轉業四行義(一一)
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6n0122_T_011-mulu-7
+    span:
+    - body
+    - 10675
+    - 10675
+  label: 117 四修定義(一一)
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6n0122_T_011-mulu-8
+    span:
+    - body
+    - 11076
+    - 11076
+  label: 118 四不壞淨義(一一)
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6n0122_T_011-mulu-9
+    span:
+    - body
+    - 11955
+    - 11955
+  label: 119 四堅義(一一)
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6n0122_T_011-mulu-10
+    span:
+    - body
+    - 12166
+    - 12166
+  label: 120 四種道義(一一)
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6n0122_T_011-mulu-11
+    span:
+    - body
+    - 12454
+    - 12454
+  label: 121 四種善法義(一一)
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6n0122_T_011-mulu-12
+    span:
+    - body
+    - 12861
+    - 12861
+  label: 122 四種味義(一一)
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6n0122_T_011-mulu-13
+    span:
+    - body
+    - 13094
+    - 13094
+  label: 123 四德處義(一一)
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6n0122_T_011-mulu-14
+    span:
+    - body
+    - 13538
+    - 13538
+  label: 124 四種求知義(一一)
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6n0122_T_011-mulu-15
+    span:
+    - body
+    - 14787
+    - 14787
+  label: 125 四陀羅尼義(一一)
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6n0122_T_011-mulu-16
+    span:
+    - body
+    - 16325
+    - 16325
+  label: 126 四無量義(一一)
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6n0122_T_011-mulu-17
+    span:
+    - body
+    - 24188
+    - 24188
+  label: 127 四無礙義(一一)
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6n0122_T_011-mulu-18
+    span:
+    - body
+    - 27859
+    - 27859
+  label: 128 菩薩四無畏義(一一)
+  type: mulu
+  level: 1
+- ref:
+    seq: 11
+    marker_id: KR6n0122_T_011-mulu-19
+    span:
+    - body
+    - 28157
+    - 28157
+  label: 129 四攝義(一一)
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6n0122_T_012-juan-start
+    span:
+    - body
+    - 0
+    - 31753
+  label: 大乘義章卷第十二
+  type: juan
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6n0122_T_012-mulu-1
+    span:
+    - body
+    - 144
+    - 144
+  label: 130 五願義(一二)
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6n0122_T_012-mulu-2
+    span:
+    - body
+    - 452
+    - 452
+  label: 131 五戒義(一二)
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6n0122_T_012-mulu-3
+    span:
+    - body
+    - 1600
+    - 1600
+  label: 132 五品十善義(一二)
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6n0122_T_012-mulu-4
+    span:
+    - body
+    - 2674
+    - 2674
+  label: 133 五停心義(一二)
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6n0122_T_012-mulu-5
+    span:
+    - body
+    - 5429
+    - 5429
+  label: 134 五聖支定義(一二)
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6n0122_T_012-mulu-6
+    span:
+    - body
+    - 5703
+    - 5703
+  label: 135 五聖智三昧義(一二)
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6n0122_T_012-mulu-7
+    span:
+    - body
+    - 6052
+    - 6052
+  label: 136 五智義(一二)
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6n0122_T_012-mulu-8
+    span:
+    - body
+    - 8033
+    - 8033
+  label: 137 五忍義(一二)
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6n0122_T_012-mulu-9
+    span:
+    - body
+    - 9689
+    - 9689
+  label: 138 五種菩提義(一二)
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6n0122_T_012-mulu-10
+    span:
+    - body
+    - 10461
+    - 10461
+  label: 139 五種方便義(一二)
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6n0122_T_012-mulu-11
+    span:
+    - body
+    - 10762
+    - 10762
+  label: 140 五種善法義(一二)
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6n0122_T_012-mulu-12
+    span:
+    - body
+    - 10856
+    - 10856
+  label: 141 五行義(一二)
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6n0122_T_012-mulu-13
+    span:
+    - body
+    - 11797
+    - 11797
+  label: 142 五生義(一二)
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6n0122_T_012-mulu-14
+    span:
+    - body
+    - 12214
+    - 12214
+  label: 143 五無量義(一二)
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6n0122_T_012-mulu-15
+    span:
+    - body
+    - 13149
+    - 13149
+  label: 144 五德舉罪義(一二)
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6n0122_T_012-mulu-16
+    span:
+    - body
+    - 13378
+    - 13378
+  label: 145 五種教誡義(一二)
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6n0122_T_012-mulu-17
+    span:
+    - body
+    - 13515
+    - 13515
+  label: 146 六波羅蜜義(一二)
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6n0122_T_012-mulu-18
+    span:
+    - body
+    - 21590
+    - 21590
+  label: 147 六念義(一二)
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6n0122_T_012-mulu-19
+    span:
+    - body
+    - 23683
+    - 23683
+  label: 148 六種決定義(一二)
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6n0122_T_012-mulu-20
+    span:
+    - body
+    - 24240
+    - 24240
+  label: 149 六妙行義(一二)
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6n0122_T_012-mulu-21
+    span:
+    - body
+    - 24503
+    - 24503
+  label: 150 六種善法義(一二)
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6n0122_T_012-mulu-22
+    span:
+    - body
+    - 24686
+    - 24686
+  label: 151 六和敬義(一二)
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6n0122_T_012-mulu-23
+    span:
+    - body
+    - 25108
+    - 25108
+  label: 152 六修定義(一二)
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6n0122_T_012-mulu-24
+    span:
+    - body
+    - 25956
+    - 25956
+  label: 153 六三昧義(一二)
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6n0122_T_012-mulu-25
+    span:
+    - body
+    - 26494
+    - 26494
+  label: 154 六攝義(一二)
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6n0122_T_012-mulu-26
+    span:
+    - body
+    - 26769
+    - 26769
+  label: 155 七善律儀義(一二)
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6n0122_T_012-mulu-27
+    span:
+    - body
+    - 28349
+    - 28349
+  label: 156 七淨義(一二)
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6n0122_T_012-mulu-28
+    span:
+    - body
+    - 29048
+    - 29048
+  label: 157 七財義(一二)
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6n0122_T_012-mulu-29
+    span:
+    - body
+    - 29105
+    - 29105
+  label: 158 種大乘義(一二)
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6n0122_T_012-mulu-30
+    span:
+    - body
+    - 29406
+    - 29406
+  label: 159 七地義(一二)
+  type: mulu
+  level: 1
+- ref:
+    seq: 12
+    marker_id: KR6n0122_T_012-mulu-31
+    span:
+    - body
+    - 30225
+    - 30225
+  label: 160 八戒齊義(一二)
+  type: mulu
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6n0122_T_013-juan-start
+    span:
+    - body
+    - 0
+    - 29889
+  label: 大乘義章卷第十三
+  type: juan
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6n0122_T_013-mulu-1
+    span:
+    - body
+    - 56
+    - 56
+  label: 161 八禪定義(一三)
+  type: mulu
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6n0122_T_013-mulu-2
+    span:
+    - body
+    - 18736
+    - 18736
+  label: 162 八解脫義(一三)
+  type: mulu
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6n0122_T_013-mulu-3
+    span:
+    - body
+    - 23775
+    - 23775
+  label: 163 八勝處義(一三)
+  type: mulu
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6n0122_T_013-mulu-4
+    span:
+    - body
+    - 24568
+    - 24568
+  label: 164 八行觀義(一三)
+  type: mulu
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6n0122_T_013-mulu-5
+    span:
+    - body
+    - 25176
+    - 25176
+  label: 165 八大人覺義(一三)
+  type: mulu
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6n0122_T_013-mulu-6
+    span:
+    - body
+    - 25362
+    - 25362
+  label: 166 八法攝摩訶衍義(一三)
+  type: mulu
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6n0122_T_013-mulu-7
+    span:
+    - body
+    - 25712
+    - 25712
+  label: 167 九次第定義(一三)
+  type: mulu
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6n0122_T_013-mulu-8
+    span:
+    - body
+    - 25807
+    - 25807
+  label: 168 九想觀義(一三)
+  type: mulu
+  level: 1
+- ref:
+    seq: 13
+    marker_id: KR6n0122_T_013-mulu-9
+    span:
+    - body
+    - 27066
+    - 27066
+  label: 169 九斷智義(一三)
+  type: mulu
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6n0122_T_014-juan-start
+    span:
+    - body
+    - 0
+    - 26288
+  label: 大乘義章卷第十四
+  type: juan
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6n0122_T_014-mulu-1
+    span:
+    - body
+    - 107
+    - 107
+  label: 170 十想義(一四)
+  type: mulu
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6n0122_T_014-mulu-2
+    span:
+    - body
+    - 2499
+    - 2499
+  label: 171 十一切入義(一四)
+  type: mulu
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6n0122_T_014-mulu-3
+    span:
+    - body
+    - 3786
+    - 3786
+  label: 172 十聖處義(一四)
+  type: mulu
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6n0122_T_014-mulu-4
+    span:
+    - body
+    - 4093
+    - 4093
+  label: 173 十種慰喻義(一四)
+  type: mulu
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6n0122_T_014-mulu-5
+    span:
+    - body
+    - 4380
+    - 4380
+  label: 174 十願義(一四)
+  type: mulu
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6n0122_T_014-mulu-6
+    span:
+    - body
+    - 5338
+    - 5338
+  label: 175 十種供養義(一四)
+  type: mulu
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6n0122_T_014-mulu-7
+    span:
+    - body
+    - 6119
+    - 6119
+  label: 176 十無盡藏義(一四)
+  type: mulu
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6n0122_T_014-mulu-8
+    span:
+    - body
+    - 6720
+    - 6720
+  label: 177 信等十行義(一四)
+  type: mulu
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6n0122_T_014-mulu-9
+    span:
+    - body
+    - 9301
+    - 9301
+  label: 178 十明義(一四)
+  type: mulu
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6n0122_T_014-mulu-10
+    span:
+    - body
+    - 9625
+    - 9625
+  label: 179 十忍義(一四)
+  type: mulu
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6n0122_T_014-mulu-11
+    span:
+    - body
+    - 10198
+    - 10198
+  label: 180 十無生忍義(一四)
+  type: mulu
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6n0122_T_014-mulu-12
+    span:
+    - body
+    - 11564
+    - 11564
+  label: 181 十住義(一四)
+  type: mulu
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6n0122_T_014-mulu-13
+    span:
+    - body
+    - 13093
+    - 13093
+  label: 182 十行義(一四)
+  type: mulu
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6n0122_T_014-mulu-14
+    span:
+    - body
+    - 14569
+    - 14569
+  label: 183 十迴向義(一四)
+  type: mulu
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6n0122_T_014-mulu-15
+    span:
+    - body
+    - 15871
+    - 15871
+  label: 184 十地義(一四)
+  type: mulu
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6n0122_T_014-mulu-16
+    span:
+    - body
+    - 19026
+    - 19026
+  label: 185 十功德義(一四)
+  type: mulu
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6n0122_T_014-mulu-17
+    span:
+    - body
+    - 22065
+    - 22065
+  label: 186 見性十法義(一四)
+  type: mulu
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6n0122_T_014-mulu-18
+    span:
+    - body
+    - 23415
+    - 23415
+  label: 187 涅槃十因義(一四)
+  type: mulu
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6n0122_T_014-mulu-19
+    span:
+    - body
+    - 23687
+    - 23687
+  label: 188 菩薩十力義(一四)
+  type: mulu
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6n0122_T_014-mulu-20
+    span:
+    - body
+    - 24463
+    - 24463
+  label: 189 菩薩十無畏義(一四)
+  type: mulu
+  level: 1
+- ref:
+    seq: 14
+    marker_id: KR6n0122_T_014-mulu-21
+    span:
+    - body
+    - 24726
+    - 24726
+  label: 190 三乘共地義(一四)
+  type: mulu
+  level: 1
+- ref:
+    seq: 15
+    marker_id: KR6n0122_T_015-juan-start
+    span:
+    - body
+    - 0
+    - 20397
+  label: 大乘義章卷第十五
+  type: juan
+  level: 1
+- ref:
+    seq: 15
+    marker_id: KR6n0122_T_015-mulu-1
+    span:
+    - body
+    - 65
+    - 65
+  label: 191 十智義(一五)
+  type: mulu
+  level: 1
+- ref:
+    seq: 15
+    marker_id: KR6n0122_T_015-mulu-2
+    span:
+    - body
+    - 10312
+    - 10312
+  label: 192 十一智義(一五)
+  type: mulu
+  level: 1
+- ref:
+    seq: 15
+    marker_id: KR6n0122_T_015-mulu-3
+    span:
+    - body
+    - 10824
+    - 10824
+  label: 193 十一淨義(一五)
+  type: mulu
+  level: 1
+- ref:
+    seq: 15
+    marker_id: KR6n0122_T_015-mulu-4
+    span:
+    - body
+    - 11182
+    - 11182
+  label: 194 十二頭陀義(一五)
+  type: mulu
+  level: 1
+- ref:
+    seq: 15
+    marker_id: KR6n0122_T_015-mulu-5
+    span:
+    - body
+    - 13756
+    - 13756
+  label: 195 十二巧方便義(一五)
+  type: mulu
+  level: 1
+- ref:
+    seq: 15
+    marker_id: KR6n0122_T_015-mulu-6
+    span:
+    - body
+    - 14748
+    - 14748
+  label: 196 十三住義(一五)
+  type: mulu
+  level: 1
+- ref:
+    seq: 15
+    marker_id: KR6n0122_T_015-mulu-7
+    span:
+    - body
+    - 16443
+    - 16443
+  label: 197 離十四垢業義(一五)
+  type: mulu
+  level: 1
+- ref:
+    seq: 15
+    marker_id: KR6n0122_T_015-mulu-8
+    span:
+    - body
+    - 16942
+    - 16942
+  label: 198 離隱六方離四惡友攝四善友義(一五)
+  type: mulu
+  level: 1
+- ref:
+    seq: 15
+    marker_id: KR6n0122_T_015-mulu-9
+    span:
+    - body
+    - 18051
+    - 18051
+  label: 199 十四化心義(一五)
+  type: mulu
+  level: 1
+- ref:
+    seq: 20
+    marker_id: KR6n0122_T_016a-juan-start
+    span:
+    - body
+    - 0
+    - 4985
+  label: 大乘義章卷第十六本
+  type: juan
+  level: 1
+- ref:
+    seq: 20
+    marker_id: KR6n0122_T_016a-mulu-1
+    span:
+    - body
+    - 41
+    - 41
+  label: 200 十六特勝義(一六本)
+  type: mulu
+  level: 1
+- ref:
+    seq: 20
+    marker_id: KR6n0122_T_016a-mulu-2
+    span:
+    - body
+    - 2761
+    - 2761
+  label: 201 菩薩十八不共法義(一六本)
+  type: mulu
+  level: 1
+- ref:
+    seq: 20
+    marker_id: KR6n0122_T_016a-mulu-3
+    span:
+    - body
+    - 3068
+    - 3068
+  label: 202 二十種法師德義(一六本)
+  type: mulu
+  level: 1
+- ref:
+    seq: 21
+    marker_id: KR6n0122_T_016b-juan-start
+    span:
+    - body
+    - 0
+    - 20220
+  label: 大乘義章卷第十六末
+  type: juan
+  level: 1
+- ref:
+    seq: 21
+    marker_id: KR6n0122_T_016b-mulu-1
+    span:
+    - body
+    - 4
+    - 4
+  label: 203 三十七道品義(一六末)
+  type: mulu
+  level: 1
+- ref:
+    seq: 22
+    marker_id: KR6n0122_T_017a-juan-start
+    span:
+    - body
+    - 0
+    - 17059
+  label: 大乘義章卷第十七本
+  type: juan
+  level: 1
+- ref:
+    seq: 22
+    marker_id: KR6n0122_T_017a-mulu-1
+    span:
+    - body
+    - 9
+    - 9
+  label: 204 賢聖義(一七本末)
+  type: mulu
+  level: 1
+- ref:
+    seq: 23
+    marker_id: KR6n0122_T_017b-juan-start
+    span:
+    - body
+    - 0
+    - 20193
+  label: 大乘義章卷第十七末
+  type: juan
+  level: 1
+- ref:
+    seq: 18
+    marker_id: KR6n0122_T_018-juan-start
+    span:
+    - body
+    - 0
+    - 29551
+  label: 大乘義章卷第十八
+  type: juan
+  level: 1
+- ref:
+    seq: 18
+    marker_id: KR6n0122_T_018-mulu-1
+    span:
+    - body
+    - 4
+    - 4
+  label: 2 果法(十八門)
+  type: mulu
+  level: 1
+- ref:
+    seq: 18
+    marker_id: KR6n0122_T_018-mulu-2
+    span:
+    - body
+    - 29
+    - 29
+  label: 205 涅槃義(一八)
+  type: mulu
+  level: 1
+- ref:
+    seq: 18
+    marker_id: KR6n0122_T_018-mulu-3
+    span:
+    - body
+    - 21736
+    - 21736
+  label: 206 無上菩提義(一八)
+  type: mulu
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR6n0122_T_019-juan-start
+    span:
+    - body
+    - 0
+    - 23962
+  label: 大乘義章卷第十九
+  type: juan
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR6n0122_T_019-mulu-1
+    span:
+    - body
+    - 48
+    - 48
+  label: 207 淨土義(一九)
+  type: mulu
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR6n0122_T_019-mulu-2
+    span:
+    - body
+    - 5359
+    - 5359
+  label: 208 三佛義(一九)
+  type: mulu
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR6n0122_T_019-mulu-3
+    span:
+    - body
+    - 15720
+    - 15720
+  label: 209 三智義(一九)
+  type: mulu
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR6n0122_T_019-mulu-4
+    span:
+    - body
+    - 16853
+    - 16853
+  label: 210 三不護義(一九)
+  type: mulu
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR6n0122_T_019-mulu-5
+    span:
+    - body
+    - 16973
+    - 16973
+  label: 211 三念處義(一九)
+  type: mulu
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR6n0122_T_019-mulu-6
+    span:
+    - body
+    - 17183
+    - 17183
+  label: 212 四一切種淨義(一九)
+  type: mulu
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR6n0122_T_019-mulu-7
+    span:
+    - body
+    - 17547
+    - 17547
+  label: 213 二智義(一九)
+  type: mulu
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR6n0122_T_019-mulu-8
+    span:
+    - body
+    - 18389
+    - 18389
+  label: 214 四智義(一九)
+  type: mulu
+  level: 1
+- ref:
+    seq: 19
+    marker_id: KR6n0122_T_019-mulu-9
+    span:
+    - body
+    - 20699
+    - 20699
+  label: 215 四無畏義(一九)
+  type: mulu
+  level: 1
+- ref:
+    seq: 26
+    marker_id: KR6n0122_T_020a-juan-start
+    span:
+    - body
+    - 0
+    - 18615
+  label: 大乘義章卷第二十本
+  type: juan
+  level: 1
+- ref:
+    seq: 26
+    marker_id: KR6n0122_T_020a-mulu-1
+    span:
+    - body
+    - 45
+    - 45
+  label: 216 五分法身義(二〇本)
+  type: mulu
+  level: 1
+- ref:
+    seq: 26
+    marker_id: KR6n0122_T_020a-mulu-2
+    span:
+    - body
+    - 1949
+    - 1949
+  label: 217 五眼義(二〇本)
+  type: mulu
+  level: 1
+- ref:
+    seq: 26
+    marker_id: KR6n0122_T_020a-mulu-3
+    span:
+    - body
+    - 6771
+    - 6771
+  label: 218 六通義(二〇本)
+  type: mulu
+  level: 1
+- ref:
+    seq: 27
+    marker_id: KR6n0122_T_020b-juan-start
+    span:
+    - body
+    - 0
+    - 18369
+  label: 大乘義章卷第二十末
+  type: juan
+  level: 1
+- ref:
+    seq: 27
+    marker_id: KR6n0122_T_020b-mulu-1
+    span:
+    - body
+    - 4
+    - 4
+  label: 219 十號義(二〇末)
+  type: mulu
+  level: 1
+- ref:
+    seq: 27
+    marker_id: KR6n0122_T_020b-mulu-2
+    span:
+    - body
+    - 2280
+    - 2280
+  label: 220 十力義(二〇末)
+  type: mulu
+  level: 1
+- ref:
+    seq: 27
+    marker_id: KR6n0122_T_020b-mulu-3
+    span:
+    - body
+    - 10465
+    - 10465
+  label: 221 十八不共法義(二〇末)
+  type: mulu
+  level: 1
+- ref:
+    seq: 27
+    marker_id: KR6n0122_T_020b-mulu-4
+    span:
+    - body
+    - 13676
+    - 13676
+  label: 222 百四十不共法義(二〇末)
+  type: mulu
+  level: 1
+- ref:
+    seq: 27
+    marker_id: KR6n0122_T_020b-mulu-5
+    span:
+    - body
+    - 18140
+    - 18140
+  label: 五、雜法聚(已下闕)
+  type: mulu
+  level: 1
+hash: sha256:bb0527ae9089f38faed08430e69fc7c2078de4450c23f969a2cd3ff6053933c6
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
