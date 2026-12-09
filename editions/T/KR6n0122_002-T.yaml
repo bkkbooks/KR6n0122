@@ -8,13 +8,13 @@ body:
   hash: sha256:c276a70c90a3a4cb180fefc81dcfa3aaa4d550fbbbd32f07b00688054b67a8b6
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 大乘義章卷第二, id: KR6n0122_T_002-juan-start, juan_n: '002', jhead: 大乘義章卷第二}
-  - {type: 其他, offset: 47, content: 10 三解脫門義(二), id: KR6n0122_T_002-mulu-1, level: '2'}
-  - {type: 其他, offset: 3704, content: 11 三有為義(二), id: KR6n0122_T_002-mulu-2, level: '2'}
-  - {type: 其他, offset: 11730, content: 12 三無為義(二), id: KR6n0122_T_002-mulu-3, level: '2'}
-  - {type: 其他, offset: 26031, content: 13 四空義(二), id: KR6n0122_T_002-mulu-4, level: '2'}
-  - {type: 其他, offset: 27197, content: 14 四優檀那義(二), id: KR6n0122_T_002-mulu-5, level: '2'}
-  - {type: 其他, offset: 30505, content: 15 四悉檀義(二), id: KR6n0122_T_002-mulu-6, level: '2'}
-  - {type: 其他, offset: 31744, content: 16 四真實義(二), id: KR6n0122_T_002-mulu-7, level: '2'}
+  - {type: 'cbeta:mulu', offset: 47, content: 10 三解脫門義(二), id: KR6n0122_T_002-mulu-1, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 3704, content: 11 三有為義(二), id: KR6n0122_T_002-mulu-2, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 11730, content: 12 三無為義(二), id: KR6n0122_T_002-mulu-3, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 26031, content: 13 四空義(二), id: KR6n0122_T_002-mulu-4, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 27197, content: 14 四優檀那義(二), id: KR6n0122_T_002-mulu-5, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 30505, content: 15 四悉檀義(二), id: KR6n0122_T_002-mulu-6, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 31744, content: 16 四真實義(二), id: KR6n0122_T_002-mulu-7, level: '2', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 32378, content: 大乘義章卷第二, id: KR6n0122_T_002-juan-end, juan_n: '002', jhead: 大乘義章卷第二}
 metadata:
   title: 大乘義章
@@ -24,4 +24,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/T/T44/T44n1851.xml
     old_id: T44n1851
-hash: sha256:1819083f928077f7ba603e59fee470f00d6e550d8121995f9b975e92780191ed
+hash: sha256:34f7a926ec7bbf85c3a739d4cf72714043fa8c7ad9567487fbbe9d8629c6c8a3

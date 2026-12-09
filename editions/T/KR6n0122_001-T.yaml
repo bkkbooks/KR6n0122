@@ -8,17 +8,17 @@ body:
   hash: sha256:9e425886ae5f491d39f7660c24f8542a72987bfc474a6e5dbbd3441f5fd70c84
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 大乘義章卷第一草書惑人傷失之甚傳者必真慎勿草書, id: KR6n0122_T_001-juan-start, juan_n: '001', jhead: 大乘義章卷第一草書惑人傷失之甚傳者必真慎勿草書}
-  - {type: 其他, offset: 52, content: 一、教聚(三門), id: KR6n0122_T_001-mulu-1, level: '1'}
-  - {type: 其他, offset: 52, content: 1 眾經教迹義(一), id: KR6n0122_T_001-mulu-2, level: '2'}
-  - {type: 其他, offset: 2928, content: 2 三藏義(一), id: KR6n0122_T_001-mulu-3, level: '2'}
-  - {type: 其他, offset: 7375, content: 3 十二部經義(一), id: KR6n0122_T_001-mulu-4, level: '2'}
-  - {type: 其他, offset: 10107, content: 二、義法聚(二十六門), id: KR6n0122_T_001-mulu-5, level: '1'}
-  - {type: 其他, offset: 10140, content: 4 佛性義(一), id: KR6n0122_T_001-mulu-6, level: '2'}
-  - {type: 其他, offset: 18705, content: 5 假名義(一), id: KR6n0122_T_001-mulu-7, level: '2'}
-  - {type: 其他, offset: 24024, content: 6 入不二門義(一), id: KR6n0122_T_001-mulu-8, level: '2'}
-  - {type: 其他, offset: 25592, content: 7 二諦義(一), id: KR6n0122_T_001-mulu-9, level: '2'}
-  - {type: 其他, offset: 29607, content: 8 二無我義(一), id: KR6n0122_T_001-mulu-10, level: '2'}
-  - {type: 其他, offset: 32412, content: 9 如法性實際義(一), id: KR6n0122_T_001-mulu-11, level: '2'}
+  - {type: 'cbeta:mulu', offset: 52, content: 一、教聚(三門), id: KR6n0122_T_001-mulu-1, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 52, content: 1 眾經教迹義(一), id: KR6n0122_T_001-mulu-2, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 2928, content: 2 三藏義(一), id: KR6n0122_T_001-mulu-3, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 7375, content: 3 十二部經義(一), id: KR6n0122_T_001-mulu-4, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 10107, content: 二、義法聚(二十六門), id: KR6n0122_T_001-mulu-5, level: '1', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 10140, content: 4 佛性義(一), id: KR6n0122_T_001-mulu-6, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 18705, content: 5 假名義(一), id: KR6n0122_T_001-mulu-7, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 24024, content: 6 入不二門義(一), id: KR6n0122_T_001-mulu-8, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 25592, content: 7 二諦義(一), id: KR6n0122_T_001-mulu-9, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 29607, content: 8 二無我義(一), id: KR6n0122_T_001-mulu-10, level: '2', mulu_type: 其他}
+  - {type: 'cbeta:mulu', offset: 32412, content: 9 如法性實際義(一), id: KR6n0122_T_001-mulu-11, level: '2', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 34489, content: 大乘義章卷第一, id: KR6n0122_T_001-juan-end, juan_n: '001', jhead: 大乘義章卷第一}
 metadata:
   title: 大乘義章
@@ -28,4 +28,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/T/T44/T44n1851.xml
     old_id: T44n1851
-hash: sha256:821e6f35a264a69760fdef41d2d2f596af44ee52ad5266a77789e7985f3aa835
+hash: sha256:4b3cfc657a2d075017d42c7f098dba0131913a300c9a1dbea3a1fe9945e4720d

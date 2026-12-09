@@ -8,7 +8,7 @@ body:
   hash: sha256:3d2c4527710e2b68a5b776a09b6af3fe7081c257b84057b9f8764f456b17832b
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 大乘義章卷第十六末, id: KR6n0122_T_016b-juan-start, juan_n: 016b, jhead: 大乘義章卷第十六末}
-  - {type: 其他, offset: 4, content: 203 三十七道品義(一六末), id: KR6n0122_T_016b-mulu-1, level: '3'}
+  - {type: 'cbeta:mulu', offset: 4, content: 203 三十七道品義(一六末), id: KR6n0122_T_016b-mulu-1, level: '3', mulu_type: 其他}
   - {type: 'cbeta:juan-end', offset: 20220, content: 大乘義章卷十六末終, id: KR6n0122_T_016b-juan-end, juan_n: 016b, jhead: 大乘義章卷十六末終}
 metadata:
   title: 大乘義章
@@ -18,4 +18,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/T/T44/T44n1851.xml
     old_id: T44n1851
-hash: sha256:ef29acb01b41dbbc9b9af04efae6d94ae9ee7805517c75fedb28a52ccfc57059
+hash: sha256:c388402504087d9f5162dc0e4d8adca7419013f6fff6c4ddb80cf57237a878cf
